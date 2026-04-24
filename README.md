@@ -17,6 +17,8 @@ The physical dimension of the chassis is approximately **10 cm (width) x 15 cm (
 
 The design focuses on simplicity and functionality, while also considering stability, wiring reliability, and proper motor control.
 
+weight: 239 grams with attachment, 231 grams without attachment
+
 ## List of Materials
 - ESP8266 (NodeMCU)
 - TB6612FNG Motor Driver
@@ -105,7 +107,8 @@ The design focuses on simplicity and functionality, while also considering stabi
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8d74a58e-5c5d-4272-8123-8395dc1270f1" width="700"/><br>
   <img src="https://github.com/user-attachments/assets/969bff57-44ae-46c1-bae5-7394366dbef2" width="700"/><br>
-  <img src="https://github.com/user-attachments/assets/dfcbd220-bc40-4dbf-82fa-97deadf7346a" width="700"/>
+  <img src="https://github.com/user-attachments/assets/dfcbd220-bc40-4dbf-82fa-97deadf7346a" width="700"/><br>
+  <b>Figure 11.</b> Code
 </p>
 
 ## Sample Videos
@@ -118,6 +121,19 @@ The design focuses on simplicity and functionality, while also considering stabi
   https://drive.google.com/drive/folders/1QVqD4tD2xSlAiUcl9C4YUOlIgudRmwlL?usp=share_link
 </p>
 
+## Pictures
+<table align="center">
+<tr>
+<td><img src="https://github.com/user-attachments/assets/44fe3637-3cb0-4071-9684-f01bb6625b8f" width="400"/></td>
+<td><img src="https://github.com/user-attachments/assets/3e5c1179-a211-4e8f-bb9d-53026a6cc000" width="400"/></td>
+</tr>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/e38cae10-a319-45f5-ae43-24f9a099513d" width="400"/></td>
+<td><img src="https://github.com/user-attachments/assets/302db328-1551-4493-99f0-1cdc17419d57" width="400"/></td>
+</tr>
+</table>
+
+
 ## Screenshot of Approval
 
 <p align="center">
@@ -125,4 +141,8 @@ The design focuses on simplicity and functionality, while also considering stabi
 </p>
 
 ## Conclusion
-This project demonstrates the implementation of a simple RC mobot using an ESP8266 and a motor driver. The development process required careful attention to wiring, pin configuration, and mechanical setup. Small factors such as loose jumper wires and improper wheel height significantly affected performance. Overall, the project provided practical experience in microcontroller integration, motor control, and system troubleshooting.
+This project demonstrates the implementation of a simple RC mobot using an ESP8266 and a TB6612FNG motor driver. Throughout the development process, I encountered several challenges, especially in understanding the correct pin configuration of the ESP8266 and properly interfacing it with the motor driver. Troubleshooting took a significant amount of time, since even small issues such as loose jumper wires or unstable connections could prevent the system from working properly.
+
+I also had fun participating in the competition with my classmates. It made the project more enjoyable and gave a chance to see different designs and approaches from others. Given the opportunity, I would gladly do this kind of activity again since it was both challenging and enjoyable.
+
+Overall, this project helped me better understand microcontroller programming, motor control, and the importance of proper wiring and hardware setup. It also improved my problem-solving skills, especially when dealing with unexpected issues during testing.
