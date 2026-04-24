@@ -24,6 +24,8 @@ The design focuses on simplicity and functionality, while also considering stabi
 - 1x Caster Wheel
 - 2x 18650 Batteries
 - Jumper Wires
+- Universal PCB
+- Female Header
 - Spacer
 - Nuts and Bolts
 - Chassis / Base Platform
@@ -56,26 +58,47 @@ The design focuses on simplicity and functionality, while also considering stabi
 
 ## Mechanical Structure Views
 
-**Figure 4.** Top View
-<img width="549" height="735" alt="Screenshot 2026-04-24 at 1 07 58 PM" src="https://github.com/user-attachments/assets/48e25e41-5c01-48c5-9908-d78d874f98e0" />
+<table align="center">
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/48e25e41-5c01-48c5-9908-d78d874f98e0" width="300"/><br>
+<b>Figure 4.</b> Top View
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/0beb9edf-79d2-488d-90be-648970f3a4b0" width="300"/><br>
+<b>Figure 5.</b> Bottom View
+</td>
+</tr>
 
-**Figure 5.** Bottom View 
-<img width="547" height="732" alt="Screenshot 2026-04-24 at 1 07 38 PM" src="https://github.com/user-attachments/assets/0beb9edf-79d2-488d-90be-648970f3a4b0" />
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/eeed4667-c888-4d8e-aab3-b4717c4314db" width="300"/><br>
+<b>Figure 6.</b> Front View
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/f76598eb-d3ef-494c-bd4f-460d4fbeb2c0" width="300"/><br>
+<b>Figure 7.</b> Back View
+</td>
+</tr>
 
-**Figure 6.** Front View 
-<img width="542" height="728" alt="image" src="https://github.com/user-attachments/assets/eeed4667-c888-4d8e-aab3-b4717c4314db" />
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/c2fd3da6-ff0d-45cd-9c81-753136f490de" width="350"/><br>
+<b>Figure 8.</b> Left Side View
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/f579be69-daa0-4fdc-9f97-78f95405b981" width="350"/><br>
+<b>Figure 9.</b> Right Side View
+</td>
+</tr>
 
-**Figure 7.** Back View 
-<img width="546" height="729" alt="Screenshot 2026-04-24 at 1 07 10 PM" src="https://github.com/user-attachments/assets/6c27def6-06aa-45f7-b0e3-050c5e9b57fb" />
-
-**Figure 8.** Left Side View 
-<img width="963" height="712" alt="Screenshot 2026-04-24 at 1 09 00 PM" src="https://github.com/user-attachments/assets/c2fd3da6-ff0d-45cd-9c81-753136f490de" />
-
-**Figure 7.** Right Side View 
-<img width="973" height="710" alt="Screenshot 2026-04-24 at 1 08 27 PM" src="https://github.com/user-attachments/assets/f579be69-daa0-4fdc-9f97-78f95405b981" />
-
-**Figure 8.** Isometric Views
-<img width="2144" height="1206" alt="1F5B32F4-5451-4F88-A555-9982FDE4C93A 2" src="https://github.com/user-attachments/assets/541fcb78-b93e-4aa9-9746-39762bef83d3" />
+<tr>
+<td colspan="2" align="center">
+<img src="https://github.com/user-attachments/assets/541fcb78-b93e-4aa9-9746-39762bef83d3" width="700"/><br>
+<b>Figure 10.</b> Isometric View
+</td>
+</tr>
+</table>
 
 ## Code
 
