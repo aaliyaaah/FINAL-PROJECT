@@ -57,29 +57,33 @@ The design focuses on simplicity and functionality, while also considering stabi
 ## Mechanical Structure Views
 
 **Figure 4.** Top View
-
+<img width="549" height="735" alt="Screenshot 2026-04-24 at 1 07 58 PM" src="https://github.com/user-attachments/assets/48e25e41-5c01-48c5-9908-d78d874f98e0" />
 
 **Figure 5.** Bottom View 
-
+<img width="547" height="732" alt="Screenshot 2026-04-24 at 1 07 38 PM" src="https://github.com/user-attachments/assets/0beb9edf-79d2-488d-90be-648970f3a4b0" />
 
 **Figure 6.** Front View 
-
+<img width="542" height="728" alt="image" src="https://github.com/user-attachments/assets/eeed4667-c888-4d8e-aab3-b4717c4314db" />
 
 **Figure 7.** Back View 
-
+<img width="546" height="729" alt="Screenshot 2026-04-24 at 1 07 10 PM" src="https://github.com/user-attachments/assets/6c27def6-06aa-45f7-b0e3-050c5e9b57fb" />
 
 **Figure 8.** Left Side View 
-
+<img width="963" height="712" alt="Screenshot 2026-04-24 at 1 09 00 PM" src="https://github.com/user-attachments/assets/c2fd3da6-ff0d-45cd-9c81-753136f490de" />
 
 **Figure 7.** Right Side View 
-
+<img width="973" height="710" alt="Screenshot 2026-04-24 at 1 08 27 PM" src="https://github.com/user-attachments/assets/f579be69-daa0-4fdc-9f97-78f95405b981" />
 
 **Figure 8.** Isometric Views
-
+<img width="2144" height="1206" alt="1F5B32F4-5451-4F88-A555-9982FDE4C93A 2" src="https://github.com/user-attachments/assets/541fcb78-b93e-4aa9-9746-39762bef83d3" />
 
 ## Code
 
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8d74a58e-5c5d-4272-8123-8395dc1270f1" width="700"/><br>
+  <img src="https://github.com/user-attachments/assets/969bff57-44ae-46c1-bae5-7394366dbef2" width="700"/><br>
+  <img src="https://github.com/user-attachments/assets/dfcbd220-bc40-4dbf-82fa-97deadf7346a" width="700"/>
+</p>
 
 ## Sample Videos
 
